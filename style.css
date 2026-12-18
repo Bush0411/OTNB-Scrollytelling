@@ -1,0 +1,395 @@
+.body{
+    margin: 0 auto;
+    overflow-x: hidden;
+}
+
+h2{
+    font-family: "Pirata One", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 50px;
+}
+
+button{
+    font-family: "Pirata One", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 50px;
+    margin-top: 15px;
+}
+
+p{
+    font-family: "Quintessential", serif;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 24px;
+}
+
+.height__100vh{
+    height: 100vh !important;
+}
+
+.page__cadre{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    height: 200vh;
+    background-color: rgb(11, 11, 11);
+}
+
+.background__weather{
+    animation-play-state: running;
+}
+
+.animation__cadre img{ 
+    opacity: 0; 
+}
+
+.animation__cadre img.frame__active{ 
+    opacity: 1; 
+}
+
+.cadran{
+    position: fixed;
+    top: 0;
+    left: calc(50% - 100vh);
+    width: 200vh;
+    height: 200vh;
+}
+
+.cadran img{
+    position: absolute;
+}
+
+.cercle{
+    background-color: none;
+    background: none;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 220vh;
+    height: 220vh;
+    margin-top: -3vh;
+}
+
+.soleil{
+    position: relative;
+    width: 80vh;
+    height: 80vh;
+    margin-left: 3vw;
+    margin-top: 115vh;
+    transform: rotate(-135deg);
+}
+
+.lune{
+    position: relative;
+    width: 70vh;
+    height: 70vh;
+    right: 6vw;
+    top: 10vh;
+    transform: rotate(45deg);
+}
+
+.cadre{
+    display: grid;
+    position: sticky;
+    top: 20vh;
+    height: 60vh;
+    aspect-ratio: 1;          /* boîte carrée : largeur = hauteur, tout en % suit */
+}
+
+.cadre img{                   /* le cadre doré (cadre.png) */
+    position: absolute;
+    grid-area: 1/1;
+    z-index: 0;
+    width: 107%;              /* devient la hauteur visible après la rotation de 90° */
+    height: 110%;             /* devient la largeur visible */
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%) rotate(90deg);
+    margin-top: 30%;
+}
+
+.animation__cadre img{        /* les 47 images, dans la fenêtre du cadre */
+    position: absolute;
+    grid-area: 1/1;
+    z-index: 0;
+    width: 75%;
+    height: 80%;
+    object-fit: cover;        /* remplit la fenêtre sans déformer l'image */
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%) rotate(0deg);
+}
+
+.txt__cadre__brule{
+    margin: auto;
+    position: relative;
+    text-align: center;
+    width: 53%;
+    top: -40%;
+    padding: 1.5vh 1vw;                /* de l'air entre le texte et les volutes */
+    background-image: url(assets/cadre.svg);
+    background-size: 100% 100%;        /* le SVG remplit toute la boîte */
+    background-repeat: no-repeat;
+    color: rgb(225, 218, 174);
+}
+
+.cadre p{
+    font-family: "Pirata One", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 5vh;
+    margin-top: -2vh;
+}
+
+.display__flex{
+    display: flex !important;
+}
+
+.display__none{
+    display: none !important;
+}
+
+.btn{
+    height: 50vh;
+    margin: 25vh 0;
+    background: none;
+    border: none;
+    width: 0;
+}
+
+.page__parchemin__ouvert{
+    display: none;
+    position: sticky;
+    margin: auto;
+    justify-content: center;
+    padding: 32px;
+    border: 1px solid black;
+    box-sizing: border-box;
+    width: 100vw;
+    height: 400vh;
+    background-image: url(assets/fond\ papier.jpg);
+}
+
+.page__parchemin__ouvert__div{
+    position: sticky;
+    top: 0;
+    height: 100vh;
+}
+
+.txt__parchemin{
+    width: 80ch;
+}
+
+.txt__parchemin p{
+    font-size: 20px;
+}
+
+.temp__video{
+    position: fixed;
+    animation: fondu 2s forwards;
+    object-fit: unset;
+}
+
+.final__video,
+.frame2__video,
+.frame3__video{
+    opacity: 100%;
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    object-fit: unset;
+}
+
+.frame2__video,
+.frame3__video{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+}
+
+.video1Play1{
+    display: flex !important;
+    animation-play-state: play;
+}
+
+.videoStop{
+    animation-play-state: paused;
+}
+
+.frame1,
+.frame2,
+.frame3,
+.fin{
+    display: none;
+    justify-content: center;
+    flex-wrap: wrap;
+    position: relative;
+    z-index: 1;
+    height: 100vh;
+    margin-top: -100vh;
+    padding: 0;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.frame2,
+.frame3,
+.fin,
+.oui1,
+.oui2,
+.oui3,
+.non1,
+.non2,
+.non3{
+    margin: 0;
+    background-image: url(assets/fond\ papier.jpg);
+}
+
+.frame1,
+.frame2,
+.frame3{
+    flex-direction: column;
+    flex-wrap: nowrap;
+    align-items: flex-start;
+    justify-content: flex-start;
+}
+
+.frame1 p,
+.frame2 p,
+.frame3 p{
+    width: 70ch;
+    max-width: 40vw;
+    margin-left: 2.5vw;
+    margin-bottom: 0;
+}
+
+.animation__fondu{
+    animation: fondu 3s forwards;
+}
+
+.pave{
+    opacity: 0;
+}
+
+.dilemme{
+    opacity: 0;
+    width: 600px;
+    margin: 64px 0 0 1vw;
+    text-align: center;
+}
+
+.choix1,
+.choix2,
+.choix3{
+    opacity: 0;
+    display: flex;
+    width: 600px;
+    gap: 30px;
+    justify-content: center;
+    margin: 32px 0 0 1vw;
+}
+
+.frame1 button,
+.frame2 button,
+.frame3 button{
+    width: 250px;
+    height: 100px;
+    border: solid 2px black;
+    margin-top: 0;
+}
+
+.oui1,
+.oui2,
+.oui3,
+.non1,
+.non2,
+.non3,
+.refresh{
+    transition: transform 0.3s, box-shadow 0.3s;
+    border-radius: 4px;
+}
+
+.oui1:hover,
+.oui2:hover,
+.oui3:hover,
+.non1:hover,
+.non2:hover,
+.non3:hover,
+.refresh:hover{
+    transform: translate(-4px, -4px);
+    box-shadow: 4px 4px 5px;
+}
+
+.plus__tard{
+    position: absolute;
+}
+
+.pave:first-child{
+    margin-top: 6vh;
+}
+
+.pave:not(:first-child){
+    margin-top: 64px;
+}
+
+.game__over{
+    display: none;
+    overflow: hidden;
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-content: center;
+    height: 100vh;
+}
+
+.game__over h2{
+    margin: auto;
+    margin-top: 5vh;
+}
+
+.game__over img{
+    position: absolute;
+    width: 100vw;
+    height: 100vh;
+    z-index: -1;
+}
+
+.refresh{
+    margin: auto;
+    background-image: url(assets/fond\ papier.jpg);
+    padding: 8px;
+}
+
+.refresh a{
+    text-decoration: none;
+    list-style: none;
+    color: black;
+}
+
+.transition__frame1,
+.transition__frame2,
+.transition__frame3{
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    min-height: 100vh;
+    padding: 0 10vw;
+    box-sizing: border-box;
+    background-color: black;
+    color: white;
+    text-align: center;
+}
+
+.fin{
+    display: none;
+}

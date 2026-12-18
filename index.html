@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scrolytelling Vlad Tepes</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="animation.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pirata+One&family=Quintessential&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/SplitText.min.js"></script>
+    <script src="app.js" defer></script>
+</head>
+<body class="body">
+    <main>
+        <section class="page__cadre">
+            <div class="cadran">
+                <img class="cercle" src="assets/Roue solaire V4.png" alt="">
+                <!-- <img class="lune" src="assets/Lune.png" alt="">
+                <img class="soleil" src="assets/Soleil.png" alt=""> -->
+            </div>
+            <div class="cadre">
+                <p class="txt__cadre__brule"></p>
+                <div class="animation__cadre">
+                    <img src="assets/DraculaVlad/frame_007.jpg" alt="">
+                    <img src="assets/DraculaVlad/frame_008.jpg" alt="">
+                    <img src="assets/DraculaVlad/frame_009.jpg" alt="">
+                    <img src="assets/DraculaVlad/frame_010.jpg" alt="">
+                    <img src="assets/DraculaVlad/frame_011.jpg" alt="">
+                    <img src="assets/DraculaVlad/frame_012.jpg" alt="">
+                    <img src="assets/DraculaVlad/frame_013.jpg" alt="">
+                    <img src="assets/DraculaVlad/frame_014.jpg" alt="">
+                    <img src="assets/DraculaVlad/frame_015.jpg" alt="">
+                    <img src="assets/DraculaVlad/frame_016.jpg" alt="">
+                    <img src="assets/DraculaVlad/frame_017.jpg" alt="">
+                    <img src="assets/DraculaVlad/frame_018.jpg" alt="">
+                    <img src="assets/DraculaVlad/frame_019.jpg" alt="">
+                    <img src="assets/DraculaVlad/frame_020.jpg" alt="">
+                    <img src="assets/DraculaVlad/frame_021.jpg" alt="">
+                    <img src="assets/DraculaVlad/frame_022.jpg" alt="">
+                    <img src="assets/DraculaVlad/frame_023.jpg" alt="">
+                    <img src="assets/DraculaVlad/frame_024.jpg" alt="">
+                    <img src="assets/DraculaVlad/frame_025.jpg" alt="">
+                    <img src="assets/DraculaVlad/frame_026.jpg" alt="">
+                    <img src="assets/DraculaVlad/frame_027.jpg" alt="">
+                    <img src="assets/DraculaVlad/frame_028.jpg" alt="">
+                    <img src="assets/DraculaVlad/frame_029.jpg" alt="">
+                    <img src="assets/DraculaVlad/frame_030.jpg" alt="">
+                    <img src="assets/DraculaVlad/frame_031.jpg" alt="">
+                    <img src="assets/DraculaVlad/frame_032.jpg" alt="">
+                    <img src="assets/DraculaVlad/frame_033.jpg" alt="">
+                    <img src="assets/DraculaVlad/frame_034.jpg" alt="">
+                    <img src="assets/DraculaVlad/frame_035.jpg" alt="">
+                    <img src="assets/DraculaVlad/frame_036.jpg" alt="">
+                    <img src="assets/DraculaVlad/frame_037.jpg" alt="">
+                    <img src="assets/DraculaVlad/frame_038.jpg" alt="">
+                    <img src="assets/DraculaVlad/frame_039.jpg" alt="">
+                    <img src="assets/DraculaVlad/frame_040.jpg" alt="">
+                    <img src="assets/DraculaVlad/frame_041.jpg" alt="">
+                    <img src="assets/DraculaVlad/frame_042.jpg" alt="">
+                    <img src="assets/DraculaVlad/frame_043.jpg" alt="">
+                    <img src="assets/DraculaVlad/frame_044.jpg" alt="">
+                    <img src="assets/DraculaVlad/frame_045.jpg" alt="">
+                    <img src="assets/DraculaVlad/frame_046.jpg" alt="">
+                    <img src="assets/DraculaVlad/frame_047.jpg" alt="">
+                    <img src="assets/DraculaVlad/frame_048.jpg" alt="">
+                    <img src="assets/DraculaVlad/frame_049.jpg" alt="">
+                    <img src="assets/DraculaVlad/frame_050.jpg" alt="">
+                    <img src="assets/DraculaVlad/frame_051.jpg" alt="">
+                    <img src="assets/DraculaVlad/frame_052.jpg" alt="">
+                    <img src="assets/DraculaVlad/frame_053.jpg" alt="">
+                    <img src="assets/DraculaVlad/frame_054.jpg" alt="">
+                    <img src="assets/DraculaVlad/frame_055.jpg" alt="">
+                    <img src="assets/DraculaVlad/frame_056.jpg" alt="">
+                    <img src="assets/DraculaVlad/frame_057.jpg" alt="">
+                    <img src="assets/DraculaVlad/frame_058.jpg" alt="">
+                    <img src="assets/DraculaVlad/frame_059.jpg" alt="">
+                    <img src="assets/DraculaVlad/frame_060.jpg" alt="">
+                    <img src="assets/DraculaVlad/frame_061.jpg" alt="">
+                    <img src="assets/DraculaVlad/frame_062.jpg" alt="">
+                    <img src="assets/DraculaVlad/frame_063.jpg" alt="">
+                    <img src="assets/DraculaVlad/frame_064.jpg" alt="">
+                    <img src="assets/DraculaVlad/frame_065.jpg" alt="">
+                    <img src="assets/DraculaVlad/frame_066.jpg" alt="">
+                    <img src="assets/DraculaVlad/frame_067.jpg" alt="">
+                    <img src="assets/DraculaVlad/frame_068.jpg" alt="">
+                    <img src="assets/DraculaVlad/frame_069.jpg" alt="">
+                    <img src="assets/DraculaVlad/frame_070.jpg" alt="">
+                </div>
+                <img class="cadre__img" src="assets/cadre.png" alt="">
+            </div>
+            <button class="btn"></button>
+        </section>
+
+        <section class="page__parchemin__ouvert">
+            <div class="page__parchemin__ouvert__div">
+                <div class="txt__parchemin">
+                    <p>19 octobre 1456.</p>
+                    <p>Chère Despina,</p>
+                    <p>Je t’écris aujourd’hui car je suis arrivé dans les camps du royaume de Vlad Tepes. Je t’avoue que je ne suis pas très à l'aise ici. Tu me connais, je n’aime pas ce principe de guerre.  Un sentiment de peur règne ici depuis qu’il a repris le pouvoir, on dit qu’il garde encore la tête décapitée de Vladislav II. Tu me manque ma tendre Despina et j’espère te revoir bientôt et en finir avec tout ça. Pour l’heure, nous avons pour ordre de mener une répression sévère au sein du pays. Ma première instruction est de faire en sorte que chaque mensonge soit le dernier. Par chance, nous avons prêté serment, ce qui me donne l’opportunité de te parler sans que mes mots ne soient surveillés. Dans un mois, nous descendront dans les rues pour se "débarrasser" des voleurs...</p>
+                </div>
+                <video class="temp__video" src="assets/Soldat & grange 3_1.mp4" muted playsinline preload alt=""></video>
+                <video class="final__video" src="assets/Soldat & grange 3_1.mp4" muted playsinline preload alt=""></video>
+            </div>
+        </section>
+
+        <section class="frame1">
+            <p class="pave">Je me suis retrouvé dans les rues de Valachie à rassembler les errants & mendiants dans une grange sous l’ordre direct de Vlad III. Un petit festin y était installé avec beaucoup de paille, une fois tous les sans-abris pris au piège, mon supérieur me tenda une torche et me demanda d’y mettre le feu sous les ordres de Vlad III :</p>
+            <h2 class="dilemme">Déclenches-tu l'incendie ?</h2>
+            <div class="choix1">
+                <button class="oui1">OUI</button>
+                <button class="non1">NON</button>
+            </div>
+        </section>
+        
+
+        <section class="transition__frame1">
+            <h2>La grange brûle avec des cris en arrière-plan. Je la regarde, choqué. </h2>
+            <h2>Compteur de morts : 11 personnes</h2>
+        </section>
+
+        <section class="frame2">
+            <video class="frame2__video" src="assets/Soldat & grange 3_1.mp4" muted playsinline preload alt=""></video>
+            <p class="plus__tard">3 ans plus tard ...</p>
+            <p class="pave">1459, Je suis monté en grade jusqu'à atteindre la garde royale de Vlad III. Aujourd’hui, il organise un banquet avec ces anciens ennemis, les Boyards, ceux-là même qui ont tué son père et son frère ainé. Il a invité 200 familles de haute noblesse, femmes et vieillards compris. Chaque soldat se plaça derrière une personne, je me retrouva alors au dos d’une femme. Vlad levis sa choppe, sonnant ainsi le glas de ces élites.</p>
+            <h2 class="dilemme">Poignardes-tu cette dame ?</h2>
+            <div class="choix2">
+                <button class="oui2">OUI</button>
+                <button class="non2">NON</button>
+            </div>
+        </section>
+
+        <section class="transition__frame2">
+            <h2>La salle se remplis de sang, la femme que tu viens de poignarder te regarde droit dans les yeux dans un dernier souffle. </h2>
+            <h2>Compteur de morts : 211 personnes</h2>
+        </section>
+
+        <section class="frame3">
+            <video class="frame3__video" src="assets/Soldat & grange 3_1.mp4" muted playsinline preload alt=""></video>
+            <p class="plus__tard">3 ans plus tard ...</p>
+            <p class="pave">1462, Une armée de 90.000 hommes arrive sur la Valachie nous sommes tous dans les dortoirs tendus. C'est en attendant les ordres avec cette boule au ventre, que des ordres de Vlad III nous ont été parvenus : préparer des pieux géants, de la graisse de coco, et 23.000 prisonniers... </p>
+            <h2 class="dilemme">Empales-tu ces gens ?</h2>
+            <div class="choix3">
+                <button class="oui3">OUI</button>
+                <button class="non3">NON</button>
+            </div>
+        </section>
+
+        <section class="transition__frame3">
+            <h2>Dans un vacarme de hurlement de douleur toi et deux autres soldats redresser un piquet prisonnier aux bouts, tu l’entends hurler dans cette lente et douloureuse souffrance.</h2>
+            <h2>Compteur de morts : 23.221 personnes</h2>
+        </section>
+
+        <section class="fin">
+            <p>voili voilou c'est fini la tcheam.</p>
+        </section>
+
+        <section class="game__over">
+            <img src="assets/Mort empalé.png" alt="">
+            <h2>Vous êtes mort empalé.</h2>
+            <div class="teinte__rouge"></div>
+            <button class="refresh"><a href="index.html">Appuie pour recommencer l'expérience.</a></button>
+        </section>
+    </main>
+</body>
+</html>
